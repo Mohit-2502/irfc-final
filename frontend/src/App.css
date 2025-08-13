@@ -1,0 +1,109 @@
+#root {
+  /* max-width: 1280px; */
+  /* margin: 0 auto; */
+  /* padding: 2rem; */
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.financial-table-container {
+    margin-bottom: 20px; /* Add some space below each table */
+}
+
+.financial-comparison {
+    border-collapse: collapse; /* Collapse borders so they don't double up */
+    width: auto; /* Allow table to size to content */
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #ddd; /* Add a border around the table */
+    font-size: 0.8em; /* Reduce font size */
+}
+
+.financial-comparison th,
+.financial-comparison td {
+    border: 1px solid #ddd; /* Add borders to table headers and data cells */
+    padding: 4px; /* Reduce padding inside cells */
+    text-align: left; /* Align text to the left */
+    font-size: 0.95em;
+    word-break: normal;
+    overflow-wrap: break-word;
+    white-space: normal;
+    color: #fff; /* White text for both header and cells */
+}
+
+.financial-comparison th {
+    background-color: transparent; /* Fully transparent background */
+    font-weight: bold;
+}
+
+/* Row hover effect: make border bold instead of background color */
+.financial-comparison tbody tr:hover {
+    background: linear-gradient(90deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.08) 100%);
+    border-width: 1px;
+    border-color: #ddd;
+}
+
+/* Optional: Style for positive/negative changes */
+.financial-comparison .positive-change {
+    color: green;
+    font-weight: bold;
+}
+
+.financial-comparison .negative-change {
+    color: red;
+    font-weight: bold;
+}
+
+.analysis {
+    margin-top: 10px;
+    padding: 10px;
+    border-left: 4px solid #007bff;
+    background-color: #e9ecef;
+    font-style: italic;
+}
+
+.financial-table-container, .financial-comparison {
+    overflow-x: auto;
+}
+
+.center-table-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}

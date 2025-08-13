@@ -1,0 +1,13 @@
+# Backend venv and cache
+backend/venv/
+backend/__pycache__/
+
+# Data and storage
+data/
+storage/
+
+# Frontend node_modules
+frontend/node_modules/
+
+# Environment variables
+.env
